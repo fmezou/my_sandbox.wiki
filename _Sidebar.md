@@ -1,2 +1,2 @@
 Sample
-[Home]
+[Home](Home)
